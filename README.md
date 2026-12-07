@@ -16,4 +16,5 @@ A compressed copy is also in this repo: [IS_4487_Final_Project_Video.mp4](IS_448
 
 - [IS_4487_Final_Project_Slideshow.pdf](IS_4487_Final_Project_Slideshow.pdf) — presentation slides
 - [Final_Project_Predicting_Video_Game_Ratings_Using_Business_Analytics.ipynb](Final_Project_Predicting_Video_Game_Ratings_Using_Business_Analytics.ipynb) — analysis notebook (KNN, logistic regression, random forest)
+- [IS_4487_Final_Project_Video_Link.pdf](IS_4487_Final_Project_Video_Link.pdf) — PDF with the YouTube link
 - [IS_4487_Final_Project_Video.mp4](IS_4487_Final_Project_Video.mp4) — presentation video (720p)
